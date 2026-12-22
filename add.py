@@ -1,3 +1,3 @@
-x=10
-y=20
+x=int(input("Enter Number"))
+y=int(input("Enter Number"))
 print(x+y)
